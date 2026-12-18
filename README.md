@@ -25,6 +25,8 @@ Each module manages exactly one Terraform resource type, following the AWS modul
 
 ### System Resources
 - `ntp-client/` - `routeros_system_ntp_client`
+- `system/script/` - `routeros_system_script`
+- `system/scheduler/` - `routeros_system_scheduler`
 
 ### Firewall Resources
 - `firewall-filter/` - `routeros_ip_firewall_filter`
