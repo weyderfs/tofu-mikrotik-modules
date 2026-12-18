@@ -16,10 +16,10 @@ Each module manages exactly one Terraform resource type, following the AWS modul
 - `interface-list-member/` - `routeros_interface_list_member`
 
 ### IP Resources
-- `dhcp-pool/` - `routeros_ip_pool`
-- `dhcp-server-network/` - `routeros_ip_dhcp_server_network`
-- `dhcp-server/` - `routeros_ip_dhcp_server`
-- `dhcp-lease/` - `routeros_ip_dhcp_server_lease`
+- `dhcp/pool/` - `routeros_ip_pool`
+- `dhcp/server-network/` - `routeros_ip_dhcp_server_network`
+- `dhcp/server/` - `routeros_ip_dhcp_server`
+- `dhcp/lease/` - `routeros_ip_dhcp_server_lease`
 - `ip-address/` - `routeros_ip_address`
 - `dns/` - `routeros_ip_dns` (was `doh/`)
 

@@ -43,4 +43,4 @@ Configura uma rede DHCP no MikroTik. Expondo todos os atributos de `routeros_ip_
 
 ## Dependências
 
-Este módulo deve ser aplicado após `dhcp-server` (o recurso `routeros_ip_dhcp_server` deve existir).
+Este módulo deve ser aplicado após `dhcp/server` (o recurso `routeros_ip_dhcp_server` deve existir).

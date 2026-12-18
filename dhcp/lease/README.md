@@ -50,8 +50,8 @@ sempre o mesmo IP quando fizer DHCP pelo MAC configurado.
 
 ## Dependências
 
-Este módulo deve ser aplicado após `dhcp-server` e `dhcp-server-network` (o servidor DHCP e a
-rede precisam existir). O IP do lease deve estar fora do range do `dhcp-pool` para evitar
+Este módulo deve ser aplicado após `dhcp/server` e `dhcp/server-network` (o servidor DHCP e a
+rede precisam existir). O IP do lease deve estar fora do range do `dhcp/pool` para evitar
 conflito.
 
 Se já existir um lease dinâmico do mesmo MAC no router, remova-o ou importe antes do apply.
